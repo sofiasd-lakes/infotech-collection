@@ -95,10 +95,11 @@ for row in rows:
     seen_ids.add(objectid)
 
     row["image_small"] = (
-        f"/objects/small/{objectid}{DERIVATIVE_EXTENSION}"
+    f"/objects/small/{objectid}_sm.jpg"
     )
+
     row["image_thumb"] = (
-        f"/objects/{THUMB_FOLDER}/{objectid}{DERIVATIVE_EXTENSION}"
+    f"/objects/thumbs/{objectid}_th.jpg"
     )
 
 missing_ids = expected_ids - seen_ids
