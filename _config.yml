@@ -10,7 +10,7 @@
 # site domain, full URL to the production location of your collection
 url: "https://sofiasd-lakes.github.io"
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: "/info-tech-collection"
+baseurl: "/infotech-collection"
 # location of code, the full url to your github repository
 source-code: "https://github.com/sofiasd-lakes/information-technologies-collection"
 
